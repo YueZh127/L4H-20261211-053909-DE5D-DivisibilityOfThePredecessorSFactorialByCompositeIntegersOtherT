@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-053909-DE5D-DivisibilityOfThePredecessorSFactorialByCompositeIntegersOtherT",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "If $m>1$ is a composite integer (not prime) and $m\\ne4$, then $m\\mid(m-1)!$.",
+          "title": "Divisibility of the predecessor's factorial by composite integers other than four",
+          "value": "It is the elementary fact behind the divisibility of each entry in a composite column of the array by its column index, and the integrality, for primes at least seven, of the entry in a prime column divided by one less than that prime.\n\nWrite the composite number as a product of two factors, each at least two, the first at most the second, and the second less than the number. If the two factors differ, both occur among the positive integers below the number, so the number divides the factorial of its predecessor. If the two factors are equal, the number is the square of a factor that is at least three, and both that factor and its double occur below the number, so this square divides the factorial of the predecessor."
+        },
+        "zh": {
+          "statement": "若 $m>1$ 为合数（非素数）且 $m\\ne4$，则 $m\\mid(m-1)!$。",
+          "title": "不等于四的合数对其前一数阶乘的整除性",
+          "value": "它是数组中位于合数列的每一项被其列指标整除，以及对不小于七的素数、该素数列中的项除以该素数减一后为整数的初等依据。\n\n把该合数写成两个因子之积，每个因子至少为二，第一个不超过第二个，且第二个小于该数。若两个因子不同，它们都出现在小于该数的正整数中，故该数整除其前一数的阶乘。若两个因子相等，则该数是一个至少为三的因子的平方，而该因子与其二倍都小于该数，故这个平方整除前一数的阶乘。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 143",
+        "path": "README.md",
+        "prior_credit": "Proof given by Haobo Ma and Wenlin Zhang; the paper presents it as a classical elementary fact with a self-contained proof.",
+        "revision": "ea8a707ffa98b0b378313ba76fb9c3c501efaf3b",
+        "sha256": "56ff2e47411754c6025e2912afdc8c2ca141ae0a5935e5b076dae77ba62363d5"
+      },
+      "state": "preparing",
+      "target_digest": "7b0c84059e18e426a70d6657698f739515b0fa649b947aef91d5617ec74303ba"
+    }
+  }
 }
