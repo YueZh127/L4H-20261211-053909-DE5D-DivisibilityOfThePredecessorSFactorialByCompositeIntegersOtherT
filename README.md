@@ -1,3 +1,19 @@
+# Divisibility of the predecessor's factorial by composite integers other than four
+
+## Original statement
+
+If $m>1$ is a composite integer (not prime) and $m\ne4$, then $m\mid(m-1)!$.
+
+## Source or original work
+
+The cited manuscript, version 2.
+
+## Definitions and assumptions
+
+$m>1$, $m$ not prime, $m\ne4$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
