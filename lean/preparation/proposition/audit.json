@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "$m=4$ excluded ($4\\nmid 3!=6$); $m=1$ and primes excluded.\n\nRetained upstream correspondence argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+      "clause": "curated-target",
+      "conclusion": "$m\\mid(m-1)!$.\n\nRetained upstream correspondence argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+      "definitions": "Composite: an integer $m>1$ that is not prime. No other notion needed.\n\nRetained upstream correspondence argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+      "dependencies": "Elementary factorization $m=ab$, $2\\le a\\le b<m$.\n\nRetained upstream correspondence argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+      "hypotheses": "$m>1$, $m$ not prime, $m\\ne4$.\n\nRetained upstream correspondence argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+      "nonvacuity": "$m=6$: $6\\mid 5!=120$; $m=9$: $9\\mid 8!$.\n\nRetained upstream correspondence argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+      "quantifiers": "For all natural $m$.\n\nRetained upstream correspondence argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+      "scope_and_credit": "Original curated target direct-45de29dbcc325f68a2b87e4a / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted. Proof given by Haobo Ma and Wenlin Zhang; the paper presents it as a classical elementary fact with a self-contained proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0dda62cebc67c0909a3efbb615b70a5f4f18bc4b52c3242f947f276c92e1ff5b",
+  "repository": "lean4human/L4H-20261211-053909-DE5D-DivisibilityOfThePredecessorSFactorialByCompositeIntegersOtherT",
+  "reviewer_operation": "site-review-KIAGSBi7mntqGGcsI6Mb9j1DHRavr0f8ZaxxleOIzks",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Reused the existing Mathesis independent curation audit verbatim; no fresh model review. Catalog 407c78c7ba5b1e7339065805836a61ac25aab950 prepared-batch/tebni355257-logcoef.json, original source 55201071c609fd971f95a369b39086d6959eaef6 at quote_1: bytes 6506..6560 sha256 c7900dff51f87c47b2de49b6c1dc8d4dcc5ee533e4be68696c00943278e69040, Target 7b0c84059e18e426a70d6657698f739515b0fa649b947aef91d5617ec74303ba. Upstream audit 04b19a77a354ad2610fbb3c60efcae8e3476f1db55ee7b9c3b2b0b84fbd37b42. Source and Target bytes and bilingual statements match the receiver frozen version. Existing audit argument: The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous. The reading notes state the published plain-language wording of the curated motivation, contribution and credit; statements, Target and audit are unchanged.",
+  "source_digest": "56ff2e47411754c6025e2912afdc8c2ca141ae0a5935e5b076dae77ba62363d5",
+  "target_id": "proposition"
+}
