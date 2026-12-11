@@ -24,6 +24,30 @@
           "value": "它是数组中位于合数列的每一项被其列指标整除，以及对不小于七的素数、该素数列中的项除以该素数减一后为整数的初等依据。\n\n把该合数写成两个因子之积，每个因子至少为二，第一个不超过第二个，且第二个小于该数。若两个因子不同，它们都出现在小于该数的正整数中，故该数整除其前一数的阶乘。若两个因子相等，则该数是一个至少为三的因子的平方，而该因子与其二倍都小于该数，故这个平方整除前一数的阶乘。"
         }
       },
+      "review": {
+        "boundary_cases": "$m=4$ excluded ($4\\nmid 3!=6$); $m=1$ and primes excluded.",
+        "correspondence": {
+          "conclusion": "$m\\mid(m-1)!$.",
+          "correspondence": "The Lean statement `∀ m, 1 < m → ¬ m.Prime → m ≠ 4 → m ∣ (m - 1).factorial` is exactly Lemma lem:factorial, with 'composite' read as m > 1 and not prime. Truncated subtraction is harmless because m > 1, and the hypotheses are satisfiable (for example m = 6), so the statement is not vacuous.",
+          "definitions": "Composite: an integer $m>1$ that is not prime. No other notion needed.",
+          "hypotheses": "$m>1$, $m$ not prime, $m\\ne4$.",
+          "reviewer": "site-review-KIAGSBi7mntqGGcsI6Mb9j1DHRavr0f8ZaxxleOIzks",
+          "scope": "Original curated target direct-45de29dbcc325f68a2b87e4a / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "If $m>1$ is a composite integer (not prime) and $m\\ne4$, then $m\\mid(m-1)!$."
+        },
+        "dependencies": "Elementary factorization $m=ab$, $2\\le a\\le b<m$.",
+        "domains": "$m\\in\\mathbb N$.",
+        "evidence": {
+          "audit_sha256": "3ea1b44b9dbe75526e654ab53d16cb495e4de95c31475a50af2be7a4d978dd88",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0dda62cebc67c0909a3efbb615b70a5f4f18bc4b52c3242f947f276c92e1ff5b"
+        },
+        "nonvacuity": "$m=6$: $6\\mid 5!=120$; $m=9$: $9\\mid 8!$.",
+        "preparer": "site-publication-ea8a707ffa98b0b378313ba76fb9c3c501efaf3b",
+        "reviewer": "site-review-KIAGSBi7mntqGGcsI6Mb9j1DHRavr0f8ZaxxleOIzks",
+        "source_sha256": "56ff2e47411754c6025e2912afdc8c2ca141ae0a5935e5b076dae77ba62363d5",
+        "target_digest": "7b0c84059e18e426a70d6657698f739515b0fa649b947aef91d5617ec74303ba"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "ea8a707ffa98b0b378313ba76fb9c3c501efaf3b",
         "sha256": "56ff2e47411754c6025e2912afdc8c2ca141ae0a5935e5b076dae77ba62363d5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7b0c84059e18e426a70d6657698f739515b0fa649b947aef91d5617ec74303ba"
     }
   }
